@@ -51,3 +51,6 @@ All graphs can also be accessed via the ```Conjunctive``` graph internally named
 
 ### Loading
 If the SQLITE database does not exist then the files are re-loaded into a new database. The turtle files can be reloaded each time the code is run by setting ```file_reload = True```.
+
+### PySHACL
+Newly created instances can be rigorously checked against their SHACL files with PySHACL by setting ```pyshacl = True```.
