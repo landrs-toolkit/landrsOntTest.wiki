@@ -33,8 +33,8 @@ ontology_filename = ontology.${file_format}
 
 The graphs are stored in a SQLITE database named as ```db/landrs_test``` and contains the following graphs,
 #### Main graphs
-1. landrs_test, the main graph containing the ontology and instances from ```landrsOntTest```
-1. landrs_test_shape, the SHACL shapes from ```landrsOntTest```
+1. landrs_test, the main graph containing the ontology and instances from ```landrsOntTest```. Internally named ```g1```.
+1. landrs_test_shape, the SHACL shapes from ```landrsOntTest```.  Internally named ```g2```.
 
 #### Configuration graphs
 These graphs are populated from the shape files in ```/ttl```. The graph name is defined by the filename up to the collective shape naming convention ```*shapes.${file_format}```. So ```Flight_constraint_shapes.ttl``` -> ```Flight_constraint```.
@@ -44,6 +44,5 @@ These graphs are populated from the shape files in ```/ttl```. The graph name is
 1. Flight_store, shapes that define the nodes to be generated/updated during the flight. Includes the observation etc.
 1. Sensor_parse, shapes that define the sensor.
 
-
-
+All graphs can also be accessed via the ```Conjunctive``` graph internally named ```g```.
 
